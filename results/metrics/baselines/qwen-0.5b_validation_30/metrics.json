@@ -1,0 +1,40 @@
+{
+    "system": "qwen-0.5b",
+    "total_samples": 30,
+    "valid_outputs": 0,
+    "invalid_outputs": 30,
+    "invalid_output_rate": 100.0,
+    "empty_output_rate": 0.0,
+    "base_letter_mismatch_rate": 100.0,
+    "exact_sentence_match": 0.0,
+    "fallback_policy": "Use undiacritised input for invalid outputs",
+    "all_samples_with_fallback_metrics": {
+        "DER": {
+            "with_case_endings": 82.38,
+            "without_case_endings": 83.89,
+            "excluding_no_diacritic_with_ce": 100.0,
+            "excluding_no_diacritic_without_ce": 100.0
+        },
+        "WER": {
+            "with_case_endings": 100.0,
+            "without_case_endings": 99.06,
+            "excluding_no_diacritic_with_ce": 100.0,
+            "excluding_no_diacritic_without_ce": 99.06
+        },
+        "SER": {
+            "with_case_endings": 100.0,
+            "without_case_endings": 100.0,
+            "excluding_no_diacritic_with_ce": 100.0,
+            "excluding_no_diacritic_without_ce": 100.0
+        }
+    },
+    "valid_only_metrics": null,
+    "split": "validation",
+    "seed": 42,
+    "inference_time_seconds": 250.79235719999997,
+    "average_inference_seconds": 8.359745239999999,
+    "decoding": "greedy",
+    "generation_budget": "min(4096, max(128, input_tokens * 6 + 128))",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "quantization": "4-bit NF4"
+}

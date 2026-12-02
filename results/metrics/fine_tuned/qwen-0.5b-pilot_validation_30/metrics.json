@@ -1,0 +1,44 @@
+{
+    "system": "qwen-0.5b-pilot",
+    "total_samples": 30,
+    "valid_outputs": 0,
+    "invalid_outputs": 30,
+    "invalid_output_rate": 100.0,
+    "empty_output_rate": 0.0,
+    "base_letter_mismatch_rate": 100.0,
+    "exact_sentence_match": 0.0,
+    "fallback_policy": "Use undiacritised input for invalid outputs",
+    "all_samples_with_fallback_metrics": {
+        "DER": {
+            "with_case_endings": 82.38,
+            "without_case_endings": 83.89,
+            "excluding_no_diacritic_with_ce": 100.0,
+            "excluding_no_diacritic_without_ce": 100.0
+        },
+        "WER": {
+            "with_case_endings": 100.0,
+            "without_case_endings": 99.06,
+            "excluding_no_diacritic_with_ce": 100.0,
+            "excluding_no_diacritic_without_ce": 99.06
+        },
+        "SER": {
+            "with_case_endings": 100.0,
+            "without_case_endings": 100.0,
+            "excluding_no_diacritic_with_ce": 100.0,
+            "excluding_no_diacritic_without_ce": 100.0
+        }
+    },
+    "valid_only_metrics": null,
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "adapter_path": "D:\\Tashkeel-AI\\checkpoints\\qwen-0.5b-pilot\\final_adapter",
+    "training_method": "SFT + QLoRA",
+    "quantization": "4-bit NF4",
+    "split": "validation",
+    "seed": 42,
+    "decoding": "greedy",
+    "generation_budget": "min(4096, max(128, input_tokens * 6 + 128))",
+    "inference_time_seconds": 1020.8100369000022,
+    "average_inference_seconds": 34.027001230000074,
+    "peak_gpu_memory_gb": 0.535
+}

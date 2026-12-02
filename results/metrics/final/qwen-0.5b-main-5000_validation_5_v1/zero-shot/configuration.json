@@ -1,0 +1,22 @@
+{
+    "system": "zero-shot",
+    "model": "qwen-0.5b",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "run_name": "qwen-0.5b-main-5000",
+    "split": "validation",
+    "samples": 5,
+    "sample_ids": [
+        "validation_457",
+        "validation_103",
+        "validation_1127",
+        "validation_1004",
+        "validation_915"
+    ],
+    "dataset_sha256": "d85a8013f3ff59dc112686cc01aba54b040f6abdbb28407487ee13bd2a771e3c",
+    "batch_size": 4,
+    "chunk_tokens": 45,
+    "block_size": 32,
+    "inference_code_sha256": "be0959dd86bb19fd5bb37f966cdf59b2047e128abd1caf09c310896f57d6d102",
+    "evaluation_code_sha256": "8e4c8336ffb53f70ebbb268ea900459c2d7b6cfbbb64e454d252f8216a57b3ea",
+    "seed": 42
+}

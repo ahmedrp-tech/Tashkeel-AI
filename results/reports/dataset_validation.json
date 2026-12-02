@@ -1,0 +1,55 @@
+{
+    "dataset": "Tashkeela Benchmark - Fadel et al. 2019",
+    "dataset_revision": "e083579c03e489936200b69d792fd426bb576743",
+    "splits": {
+        "train": {
+            "expected_samples": 50000,
+            "total_samples": 50000,
+            "malformed_samples": 0,
+            "empty_samples": 0,
+            "input_contains_diacritics": 0,
+            "output_without_diacritics": 0,
+            "base_letter_mismatches": 0,
+            "duplicate_ids": 0,
+            "duplicate_inputs": 6,
+            "sha256": "45c65926af77077965162c465dd5fb2ac526c68c7bb76ae1319fb68b4968e3f8",
+            "count_matches": true,
+            "passed": true
+        },
+        "validation": {
+            "expected_samples": 2500,
+            "total_samples": 2500,
+            "malformed_samples": 0,
+            "empty_samples": 0,
+            "input_contains_diacritics": 0,
+            "output_without_diacritics": 0,
+            "base_letter_mismatches": 0,
+            "duplicate_ids": 0,
+            "duplicate_inputs": 0,
+            "sha256": "d85a8013f3ff59dc112686cc01aba54b040f6abdbb28407487ee13bd2a771e3c",
+            "count_matches": true,
+            "passed": true
+        },
+        "test": {
+            "expected_samples": 2500,
+            "total_samples": 2500,
+            "malformed_samples": 0,
+            "empty_samples": 0,
+            "input_contains_diacritics": 0,
+            "output_without_diacritics": 0,
+            "base_letter_mismatches": 0,
+            "duplicate_ids": 0,
+            "duplicate_inputs": 0,
+            "sha256": "e21cb02bcdf8ec6599162baf0c31aa8392566b23e6f520a93691a3cfd4c18c97",
+            "count_matches": true,
+            "passed": true
+        }
+    },
+    "leakage": {
+        "train_validation_overlap": 1,
+        "train_test_overlap": 0,
+        "validation_test_overlap": 0
+    },
+    "all_splits_passed": true,
+    "no_detected_exact_overlap": false
+}

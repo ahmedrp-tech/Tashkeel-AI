@@ -1,0 +1,23 @@
+{
+    "model": "qwen-0.5b",
+    "run_name": "qwen-0.5b-main-5000",
+    "split": "validation",
+    "total_samples": 30,
+    "total_chunks": 71,
+    "batch_size": 4,
+    "max_chunk_tokens": 45,
+    "previous_valid_outputs": 3,
+    "valid_outputs": 24,
+    "invalid_outputs": 6,
+    "valid_output_rate": 80.0,
+    "invalid_output_rate": 20.0,
+    "chunk_validity_rate": 87.32,
+    "exact_sentence_match": 13.33,
+    "inference_seconds": 197.43,
+    "average_seconds_per_sample": 6.581,
+    "peak_gpu_memory_gb": 0.5,
+    "decoding": "greedy",
+    "use_cache": true,
+    "fallback_used": false,
+    "diagnostic_only": true
+}

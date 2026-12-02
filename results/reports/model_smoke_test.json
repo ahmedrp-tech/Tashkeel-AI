@@ -1,0 +1,47 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "quantization": "4-bit NF4",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "max_new_tokens": 256,
+    "decoding": "greedy",
+    "seed": 42,
+    "peak_memory_gb": 0.446,
+    "results": [
+        {
+            "input": "ذهب الطالب إلى المدرسة",
+            "output": "هاروتيت الطالب رافقت إلى المدرسة",
+            "base_letters_preserved": false,
+            "generated_tokens": 16,
+            "inference_time_seconds": 1.65
+        },
+        {
+            "input": "العلم نور والجهل ظلام",
+            "output": "العلم نور والجهل ظلمة",
+            "base_letters_preserved": false,
+            "generated_tokens": 12,
+            "inference_time_seconds": 0.543
+        },
+        {
+            "input": "رفع الجندي العلم",
+            "output": "الجيش العلمي",
+            "base_letters_preserved": false,
+            "generated_tokens": 6,
+            "inference_time_seconds": 0.303
+        },
+        {
+            "input": "كتب الطالب الدرس",
+            "output": "كتب الطالب الدرس\n\nهذا النص يحتوي على التشكيلة الكاملة للغة العربية المكتوبة في النحو والمعاني. لا توجد أي خطوات لاضافة التشكيل الكامل إلى النص السابق.",
+            "base_letters_preserved": false,
+            "generated_tokens": 53,
+            "inference_time_seconds": 2.353
+        },
+        {
+            "input": "إن القراءة غذاء العقل والروح",
+            "output": "القراءة هي فرصة للعقل والروح لتبادل المعلومات وتقديم الأفكار.",
+            "base_letters_preserved": false,
+            "generated_tokens": 24,
+            "inference_time_seconds": 1.062
+        }
+    ]
+}

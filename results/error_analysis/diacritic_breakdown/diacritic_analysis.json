@@ -1,0 +1,644 @@
+{
+    "no-diacritics": {
+        "all": {
+            "scope": "all_samples_with_fallback",
+            "included_samples": 2500,
+            "excluded_samples": 0,
+            "arabic_letters": 426469,
+            "incorrect_letter_positions": 350530,
+            "character_mark_set_error_percent": 82.1935,
+            "per_diacritic": [
+                {
+                    "diacritic": "Fatha",
+                    "gold_count": 165487,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 165487,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Damma",
+                    "gold_count": 43246,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 43246,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasra",
+                    "gold_count": 67567,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 67567,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Sukun",
+                    "gold_count": 62656,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 62656,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Shadda",
+                    "gold_count": 21667,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 21667,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Fathatan",
+                    "gold_count": 3332,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3332,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Dammatan",
+                    "gold_count": 3149,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3149,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasratan",
+                    "gold_count": 4622,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 4622,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                }
+            ]
+        },
+        "valid_only": {
+            "scope": "valid_only",
+            "included_samples": 2500,
+            "excluded_samples": 0,
+            "arabic_letters": 426469,
+            "incorrect_letter_positions": 350530,
+            "character_mark_set_error_percent": 82.1935,
+            "per_diacritic": [
+                {
+                    "diacritic": "Fatha",
+                    "gold_count": 165487,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 165487,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Damma",
+                    "gold_count": 43246,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 43246,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasra",
+                    "gold_count": 67567,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 67567,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Sukun",
+                    "gold_count": 62656,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 62656,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Shadda",
+                    "gold_count": 21667,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 21667,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Fathatan",
+                    "gold_count": 3332,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3332,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Dammatan",
+                    "gold_count": 3149,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3149,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasratan",
+                    "gold_count": 4622,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 4622,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                }
+            ]
+        }
+    },
+    "zero-shot": {
+        "all": {
+            "scope": "all_samples_with_fallback",
+            "included_samples": 2500,
+            "excluded_samples": 0,
+            "arabic_letters": 426469,
+            "incorrect_letter_positions": 350530,
+            "character_mark_set_error_percent": 82.1935,
+            "per_diacritic": [
+                {
+                    "diacritic": "Fatha",
+                    "gold_count": 165487,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 165487,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Damma",
+                    "gold_count": 43246,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 43246,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasra",
+                    "gold_count": 67567,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 67567,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Sukun",
+                    "gold_count": 62656,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 62656,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Shadda",
+                    "gold_count": 21667,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 21667,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Fathatan",
+                    "gold_count": 3332,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3332,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Dammatan",
+                    "gold_count": 3149,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3149,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasratan",
+                    "gold_count": 4622,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 4622,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                }
+            ]
+        },
+        "valid_only": {
+            "scope": "valid_only",
+            "included_samples": 10,
+            "excluded_samples": 2490,
+            "arabic_letters": 263,
+            "incorrect_letter_positions": 220,
+            "character_mark_set_error_percent": 83.6502,
+            "per_diacritic": [
+                {
+                    "diacritic": "Fatha",
+                    "gold_count": 99,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 99,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Damma",
+                    "gold_count": 24,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 24,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasra",
+                    "gold_count": 49,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 49,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Sukun",
+                    "gold_count": 38,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 38,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Shadda",
+                    "gold_count": 7,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 7,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Fathatan",
+                    "gold_count": 3,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Dammatan",
+                    "gold_count": 4,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 4,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                },
+                {
+                    "diacritic": "Kasratan",
+                    "gold_count": 3,
+                    "predicted_count": 0,
+                    "correct_count": 0,
+                    "missing_count": 3,
+                    "extra_count": 0,
+                    "precision_percent": null,
+                    "recall_percent": 0.0,
+                    "f1_percent": 0.0,
+                    "error_rate_percent": 100.0
+                }
+            ]
+        }
+    },
+    "fine-tuned": {
+        "all": {
+            "scope": "all_samples_with_fallback",
+            "included_samples": 2500,
+            "excluded_samples": 0,
+            "arabic_letters": 426469,
+            "incorrect_letter_positions": 173430,
+            "character_mark_set_error_percent": 40.6665,
+            "per_diacritic": [
+                {
+                    "diacritic": "Fatha",
+                    "gold_count": 165487,
+                    "predicted_count": 88221,
+                    "correct_count": 84931,
+                    "missing_count": 80556,
+                    "extra_count": 3290,
+                    "precision_percent": 96.2707,
+                    "recall_percent": 51.3219,
+                    "f1_percent": 66.9518,
+                    "error_rate_percent": 48.6781
+                },
+                {
+                    "diacritic": "Damma",
+                    "gold_count": 43246,
+                    "predicted_count": 23788,
+                    "correct_count": 21060,
+                    "missing_count": 22186,
+                    "extra_count": 2728,
+                    "precision_percent": 88.532,
+                    "recall_percent": 48.6981,
+                    "f1_percent": 62.8338,
+                    "error_rate_percent": 51.3019
+                },
+                {
+                    "diacritic": "Kasra",
+                    "gold_count": 67567,
+                    "predicted_count": 35823,
+                    "correct_count": 33824,
+                    "missing_count": 33743,
+                    "extra_count": 1999,
+                    "precision_percent": 94.4198,
+                    "recall_percent": 50.0599,
+                    "f1_percent": 65.4299,
+                    "error_rate_percent": 49.9401
+                },
+                {
+                    "diacritic": "Sukun",
+                    "gold_count": 62656,
+                    "predicted_count": 34213,
+                    "correct_count": 33119,
+                    "missing_count": 29537,
+                    "extra_count": 1094,
+                    "precision_percent": 96.8024,
+                    "recall_percent": 52.8585,
+                    "f1_percent": 68.3789,
+                    "error_rate_percent": 47.1415
+                },
+                {
+                    "diacritic": "Shadda",
+                    "gold_count": 21667,
+                    "predicted_count": 11522,
+                    "correct_count": 10969,
+                    "missing_count": 10698,
+                    "extra_count": 553,
+                    "precision_percent": 95.2005,
+                    "recall_percent": 50.6254,
+                    "f1_percent": 66.1002,
+                    "error_rate_percent": 49.3746
+                },
+                {
+                    "diacritic": "Fathatan",
+                    "gold_count": 3332,
+                    "predicted_count": 1905,
+                    "correct_count": 1672,
+                    "missing_count": 1660,
+                    "extra_count": 233,
+                    "precision_percent": 87.769,
+                    "recall_percent": 50.1801,
+                    "f1_percent": 63.8534,
+                    "error_rate_percent": 49.8199
+                },
+                {
+                    "diacritic": "Dammatan",
+                    "gold_count": 3149,
+                    "predicted_count": 1980,
+                    "correct_count": 1429,
+                    "missing_count": 1720,
+                    "extra_count": 551,
+                    "precision_percent": 72.1717,
+                    "recall_percent": 45.3795,
+                    "f1_percent": 55.7224,
+                    "error_rate_percent": 54.6205
+                },
+                {
+                    "diacritic": "Kasratan",
+                    "gold_count": 4622,
+                    "predicted_count": 2567,
+                    "correct_count": 2175,
+                    "missing_count": 2447,
+                    "extra_count": 392,
+                    "precision_percent": 84.7293,
+                    "recall_percent": 47.0576,
+                    "f1_percent": 60.5091,
+                    "error_rate_percent": 52.9424
+                }
+            ]
+        },
+        "valid_only": {
+            "scope": "valid_only",
+            "included_samples": 1849,
+            "excluded_samples": 651,
+            "arabic_letters": 228548,
+            "incorrect_letter_positions": 11516,
+            "character_mark_set_error_percent": 5.0388,
+            "per_diacritic": [
+                {
+                    "diacritic": "Fatha",
+                    "gold_count": 89207,
+                    "predicted_count": 88221,
+                    "correct_count": 84931,
+                    "missing_count": 4276,
+                    "extra_count": 3290,
+                    "precision_percent": 96.2707,
+                    "recall_percent": 95.2067,
+                    "f1_percent": 95.7357,
+                    "error_rate_percent": 4.7933
+                },
+                {
+                    "diacritic": "Damma",
+                    "gold_count": 23402,
+                    "predicted_count": 23788,
+                    "correct_count": 21060,
+                    "missing_count": 2342,
+                    "extra_count": 2728,
+                    "precision_percent": 88.532,
+                    "recall_percent": 89.9923,
+                    "f1_percent": 89.2562,
+                    "error_rate_percent": 10.0077
+                },
+                {
+                    "diacritic": "Kasra",
+                    "gold_count": 35945,
+                    "predicted_count": 35823,
+                    "correct_count": 33824,
+                    "missing_count": 2121,
+                    "extra_count": 1999,
+                    "precision_percent": 94.4198,
+                    "recall_percent": 94.0993,
+                    "f1_percent": 94.2593,
+                    "error_rate_percent": 5.9007
+                },
+                {
+                    "diacritic": "Sukun",
+                    "gold_count": 33957,
+                    "predicted_count": 34213,
+                    "correct_count": 33119,
+                    "missing_count": 838,
+                    "extra_count": 1094,
+                    "precision_percent": 96.8024,
+                    "recall_percent": 97.5322,
+                    "f1_percent": 97.1659,
+                    "error_rate_percent": 2.4678
+                },
+                {
+                    "diacritic": "Shadda",
+                    "gold_count": 11597,
+                    "predicted_count": 11522,
+                    "correct_count": 10969,
+                    "missing_count": 628,
+                    "extra_count": 553,
+                    "precision_percent": 95.2005,
+                    "recall_percent": 94.5848,
+                    "f1_percent": 94.8916,
+                    "error_rate_percent": 5.4152
+                },
+                {
+                    "diacritic": "Fathatan",
+                    "gold_count": 1803,
+                    "predicted_count": 1905,
+                    "correct_count": 1672,
+                    "missing_count": 131,
+                    "extra_count": 233,
+                    "precision_percent": 87.769,
+                    "recall_percent": 92.7343,
+                    "f1_percent": 90.1834,
+                    "error_rate_percent": 7.2657
+                },
+                {
+                    "diacritic": "Dammatan",
+                    "gold_count": 1713,
+                    "predicted_count": 1980,
+                    "correct_count": 1429,
+                    "missing_count": 284,
+                    "extra_count": 551,
+                    "precision_percent": 72.1717,
+                    "recall_percent": 83.4209,
+                    "f1_percent": 77.3897,
+                    "error_rate_percent": 16.5791
+                },
+                {
+                    "diacritic": "Kasratan",
+                    "gold_count": 2486,
+                    "predicted_count": 2567,
+                    "correct_count": 2175,
+                    "missing_count": 311,
+                    "extra_count": 392,
+                    "precision_percent": 84.7293,
+                    "recall_percent": 87.4899,
+                    "f1_percent": 86.0875,
+                    "error_rate_percent": 12.5101
+                }
+            ]
+        }
+    }
+}

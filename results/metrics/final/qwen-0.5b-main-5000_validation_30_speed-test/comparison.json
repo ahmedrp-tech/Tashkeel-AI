@@ -1,0 +1,13 @@
+[
+    {
+        "system": "fine-tuned",
+        "samples": 30,
+        "DER_with_CE": 33.54,
+        "DER_without_CE": 34.23,
+        "WER_with_CE": 45.35,
+        "WER_without_CE": 43.14,
+        "invalid_rate": 20.0,
+        "exact_match": 13.333333333333334,
+        "inference_seconds": 65.94320270000026
+    }
+]

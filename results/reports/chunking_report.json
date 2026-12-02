@@ -1,0 +1,21 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "max_length": 512,
+    "seed": 42,
+    "original_samples": 1000,
+    "successfully_processed": 1000,
+    "samples_requiring_split": 281,
+    "total_chunks": 1457,
+    "failed_samples": 0,
+    "max_chunk_tokens": 512,
+    "average_chunks_per_successful_sample": 1.457,
+    "chunk_distribution": {
+        "1": 719,
+        "3": 70,
+        "2": 165,
+        "5": 14,
+        "4": 32
+    },
+    "failures": []
+}

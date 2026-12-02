@@ -1,0 +1,62 @@
+{
+    "system": "fine-tuned",
+    "total_samples": 30,
+    "valid_outputs": 24,
+    "invalid_outputs": 6,
+    "invalid_output_rate": 20.0,
+    "empty_output_rate": 0.0,
+    "base_letter_mismatch_rate": 20.0,
+    "exact_sentence_match": 13.333333333333334,
+    "fallback_policy": "Use undiacritised input for invalid outputs",
+    "all_samples_with_fallback_metrics": {
+        "DER": {
+            "with_case_endings": 33.54,
+            "without_case_endings": 34.23,
+            "excluding_no_diacritic_with_ce": 40.53,
+            "excluding_no_diacritic_without_ce": 40.67
+        },
+        "WER": {
+            "with_case_endings": 45.35,
+            "without_case_endings": 43.14,
+            "excluding_no_diacritic_with_ce": 45.01,
+            "excluding_no_diacritic_without_ce": 42.88
+        },
+        "SER": {
+            "with_case_endings": 86.67,
+            "without_case_endings": 80.0,
+            "excluding_no_diacritic_with_ce": 86.67,
+            "excluding_no_diacritic_without_ce": 80.0
+        }
+    },
+    "valid_only_metrics": {
+        "DER": {
+            "with_case_endings": 5.36,
+            "without_case_endings": 5.11,
+            "excluding_no_diacritic_with_ce": 6.25,
+            "excluding_no_diacritic_without_ce": 5.97
+        },
+        "WER": {
+            "with_case_endings": 12.91,
+            "without_case_endings": 9.51,
+            "excluding_no_diacritic_with_ce": 12.36,
+            "excluding_no_diacritic_without_ce": 9.1
+        },
+        "SER": {
+            "with_case_endings": 83.33,
+            "without_case_endings": 75.0,
+            "excluding_no_diacritic_with_ce": 83.33,
+            "excluding_no_diacritic_without_ce": 75.0
+        }
+    },
+    "model": "qwen-0.5b",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "split": "validation",
+    "seed": 42,
+    "batch_size": 16,
+    "chunk_tokens": 45,
+    "decoding": "greedy",
+    "quantization": "4-bit NF4",
+    "inference_time_seconds": 65.94320270000026,
+    "average_inference_seconds": 2.198106756666675,
+    "peak_gpu_memory_gb": 0.593
+}

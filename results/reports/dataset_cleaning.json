@@ -1,0 +1,31 @@
+{
+    "original_train_samples": 50000,
+    "cleaned_train_samples": 49993,
+    "total_removed": 7,
+    "removed_duplicates": 6,
+    "removed_validation_overlap": 1,
+    "removed_test_overlap": 0,
+    "removed_ids": {
+        "duplicates": [
+            "train_12820",
+            "train_15906",
+            "train_24552",
+            "train_28301",
+            "train_38902",
+            "train_49279"
+        ],
+        "validation_overlap": [
+            "train_2041"
+        ],
+        "test_overlap": []
+    },
+    "validation_samples": 2500,
+    "test_samples": 2500,
+    "remaining_train_validation_overlap": 0,
+    "remaining_train_test_overlap": 0,
+    "remaining_train_duplicates": 0,
+    "original_train_sha256": "45c65926af77077965162c465dd5fb2ac526c68c7bb76ae1319fb68b4968e3f8",
+    "cleaned_train_sha256": "dc7717f5eb4c7ad41689f085018e97cc50323dd43b7e14791ee3881d5dc3078d",
+    "validation_sha256": "d85a8013f3ff59dc112686cc01aba54b040f6abdbb28407487ee13bd2a771e3c",
+    "test_sha256": "e21cb02bcdf8ec6599162baf0c31aa8392566b23e6f520a93691a3cfd4c18c97"
+}

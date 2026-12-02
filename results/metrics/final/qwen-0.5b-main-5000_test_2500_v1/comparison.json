@@ -1,0 +1,35 @@
+[
+    {
+        "system": "no-diacritics",
+        "samples": 2500,
+        "DER_with_CE": 82.19,
+        "DER_without_CE": 83.28,
+        "WER_with_CE": 99.52,
+        "WER_without_CE": 98.89,
+        "invalid_rate": 0.0,
+        "exact_match": 0.0,
+        "inference_seconds": 0.0004590000171447173
+    },
+    {
+        "system": "zero-shot",
+        "samples": 2500,
+        "DER_with_CE": 82.19,
+        "DER_without_CE": 83.28,
+        "WER_with_CE": 99.52,
+        "WER_without_CE": 98.89,
+        "invalid_rate": 99.6,
+        "exact_match": 0.0,
+        "inference_seconds": 1430.8925757000397
+    },
+    {
+        "system": "fine-tuned",
+        "samples": 2500,
+        "DER_with_CE": 40.67,
+        "DER_without_CE": 40.97,
+        "WER_with_CE": 52.93,
+        "WER_without_CE": 50.22,
+        "invalid_rate": 26.040000000000003,
+        "exact_match": 13.320000000000002,
+        "inference_seconds": 2816.336688200012
+    }
+]

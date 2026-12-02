@@ -1,0 +1,55 @@
+{
+    "system": "qwen-0.5b-overfit",
+    "total_samples": 8,
+    "valid_outputs": 8,
+    "invalid_outputs": 0,
+    "invalid_output_rate": 0.0,
+    "empty_output_rate": 0.0,
+    "base_letter_mismatch_rate": 0.0,
+    "exact_sentence_match": 100.0,
+    "fallback_policy": "Use undiacritised input for invalid outputs",
+    "all_samples_with_fallback_metrics": {
+        "DER": {
+            "with_case_endings": 0.0,
+            "without_case_endings": 0.0,
+            "excluding_no_diacritic_with_ce": 0.0,
+            "excluding_no_diacritic_without_ce": 0.0
+        },
+        "WER": {
+            "with_case_endings": 0.0,
+            "without_case_endings": 0.0,
+            "excluding_no_diacritic_with_ce": 0.0,
+            "excluding_no_diacritic_without_ce": 0.0
+        },
+        "SER": {
+            "with_case_endings": 0.0,
+            "without_case_endings": 0.0,
+            "excluding_no_diacritic_with_ce": 0.0,
+            "excluding_no_diacritic_without_ce": 0.0
+        }
+    },
+    "valid_only_metrics": {
+        "DER": {
+            "with_case_endings": 0.0,
+            "without_case_endings": 0.0,
+            "excluding_no_diacritic_with_ce": 0.0,
+            "excluding_no_diacritic_without_ce": 0.0
+        },
+        "WER": {
+            "with_case_endings": 0.0,
+            "without_case_endings": 0.0,
+            "excluding_no_diacritic_with_ce": 0.0,
+            "excluding_no_diacritic_without_ce": 0.0
+        },
+        "SER": {
+            "with_case_endings": 0.0,
+            "without_case_endings": 0.0,
+            "excluding_no_diacritic_with_ce": 0.0,
+            "excluding_no_diacritic_without_ce": 0.0
+        }
+    },
+    "split": "seen_training_samples",
+    "diagnostic_only": true,
+    "checkpoint_step": 40,
+    "inference_time_seconds": 118.64047810000193
+}

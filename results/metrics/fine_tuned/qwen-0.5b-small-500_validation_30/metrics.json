@@ -1,0 +1,63 @@
+{
+    "system": "qwen-0.5b-small-500",
+    "total_samples": 30,
+    "valid_outputs": 3,
+    "invalid_outputs": 27,
+    "invalid_output_rate": 90.0,
+    "empty_output_rate": 0.0,
+    "base_letter_mismatch_rate": 90.0,
+    "exact_sentence_match": 3.3333333333333335,
+    "fallback_policy": "Use undiacritised input for invalid outputs",
+    "all_samples_with_fallback_metrics": {
+        "DER": {
+            "with_case_endings": 80.76,
+            "without_case_endings": 82.33,
+            "excluding_no_diacritic_with_ce": 98.03,
+            "excluding_no_diacritic_without_ce": 98.13
+        },
+        "WER": {
+            "with_case_endings": 98.12,
+            "without_case_endings": 97.27,
+            "excluding_no_diacritic_with_ce": 98.12,
+            "excluding_no_diacritic_without_ce": 97.27
+        },
+        "SER": {
+            "with_case_endings": 96.67,
+            "without_case_endings": 96.67,
+            "excluding_no_diacritic_with_ce": 96.67,
+            "excluding_no_diacritic_without_ce": 96.67
+        }
+    },
+    "valid_only_metrics": {
+        "DER": {
+            "with_case_endings": 11.82,
+            "without_case_endings": 16.25,
+            "excluding_no_diacritic_with_ce": 14.61,
+            "excluding_no_diacritic_without_ce": 19.12
+        },
+        "WER": {
+            "with_case_endings": 26.67,
+            "without_case_endings": 26.67,
+            "excluding_no_diacritic_with_ce": 26.67,
+            "excluding_no_diacritic_without_ce": 26.67
+        },
+        "SER": {
+            "with_case_endings": 66.67,
+            "without_case_endings": 66.67,
+            "excluding_no_diacritic_with_ce": 66.67,
+            "excluding_no_diacritic_without_ce": 66.67
+        }
+    },
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "adapter_path": "D:\\Tashkeel-AI\\checkpoints\\qwen-0.5b-small-500\\final_adapter",
+    "training_method": "SFT + QLoRA",
+    "quantization": "4-bit NF4",
+    "split": "validation",
+    "seed": 42,
+    "decoding": "greedy",
+    "generation_budget": "min(4096, max(128, input_tokens * 6 + 128))",
+    "inference_time_seconds": 1210.1034701000026,
+    "average_inference_seconds": 40.33678233666675,
+    "peak_gpu_memory_gb": 0.535
+}

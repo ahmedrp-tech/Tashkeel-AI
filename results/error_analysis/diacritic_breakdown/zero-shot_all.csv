@@ -1,0 +1,9 @@
+﻿diacritic,gold_count,predicted_count,correct_count,missing_count,extra_count,precision_percent,recall_percent,f1_percent,error_rate_percent
+Fatha,165487,0,0,165487,0,,0.0,0.0,100.0
+Damma,43246,0,0,43246,0,,0.0,0.0,100.0
+Kasra,67567,0,0,67567,0,,0.0,0.0,100.0
+Sukun,62656,0,0,62656,0,,0.0,0.0,100.0
+Shadda,21667,0,0,21667,0,,0.0,0.0,100.0
+Fathatan,3332,0,0,3332,0,,0.0,0.0,100.0
+Dammatan,3149,0,0,3149,0,,0.0,0.0,100.0
+Kasratan,4622,0,0,4622,0,,0.0,0.0,100.0

@@ -1,0 +1,57 @@
+{
+    "system": "classical_partial_50",
+    "total_samples": 100,
+    "valid_outputs": 53,
+    "invalid_outputs": 47,
+    "invalid_output_rate": 47.0,
+    "empty_output_rate": 0.0,
+    "base_letter_mismatch_rate": 47.0,
+    "exact_sentence_match": 3.0,
+    "fallback_policy": "Use undiacritised input for invalid outputs",
+    "all_samples_with_fallback_metrics": {
+        "DER": {
+            "with_case_endings": 62.1,
+            "without_case_endings": 63.01,
+            "excluding_no_diacritic_with_ce": 75.55,
+            "excluding_no_diacritic_without_ce": 75.53
+        },
+        "WER": {
+            "with_case_endings": 77.83,
+            "without_case_endings": 76.02,
+            "excluding_no_diacritic_with_ce": 77.76,
+            "excluding_no_diacritic_without_ce": 75.99
+        },
+        "SER": {
+            "with_case_endings": 94.0,
+            "without_case_endings": 93.0,
+            "excluding_no_diacritic_with_ce": 94.0,
+            "excluding_no_diacritic_without_ce": 93.0
+        }
+    },
+    "valid_only_metrics": {
+        "DER": {
+            "with_case_endings": 5.94,
+            "without_case_endings": 5.47,
+            "excluding_no_diacritic_with_ce": 6.96,
+            "excluding_no_diacritic_without_ce": 6.38
+        },
+        "WER": {
+            "with_case_endings": 16.88,
+            "without_case_endings": 11.83,
+            "excluding_no_diacritic_with_ce": 16.61,
+            "excluding_no_diacritic_without_ce": 11.74
+        },
+        "SER": {
+            "with_case_endings": 88.68,
+            "without_case_endings": 86.79,
+            "excluding_no_diacritic_with_ce": 88.68,
+            "excluding_no_diacritic_without_ce": 86.79
+        }
+    },
+    "seed": 42,
+    "model": "qwen-0.5b",
+    "run_name": "qwen-0.5b-main-5000",
+    "batch_size": 64,
+    "chunk_tokens": 45,
+    "inference_seconds": 164.80150109999522
+}

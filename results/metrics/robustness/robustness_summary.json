@@ -1,0 +1,35 @@
+[
+    {
+        "experiment": "classical_unmarked",
+        "samples": 100,
+        "DER_with_CE": 40.25,
+        "DER_without_CE": 40.58,
+        "WER_with_CE": 52.65,
+        "WER_without_CE": 49.78,
+        "invalid_rate": 23.0,
+        "exact_match": 14.000000000000002,
+        "inference_seconds": 170.976198999997
+    },
+    {
+        "experiment": "classical_partial_50",
+        "samples": 100,
+        "DER_with_CE": 62.1,
+        "DER_without_CE": 63.01,
+        "WER_with_CE": 77.83,
+        "WER_without_CE": 76.02,
+        "invalid_rate": 47.0,
+        "exact_match": 3.0,
+        "inference_seconds": 164.80150109999522
+    },
+    {
+        "experiment": "modern_msa",
+        "samples": 20,
+        "DER_with_CE": 58.51,
+        "DER_without_CE": 57.3,
+        "WER_with_CE": 83.76,
+        "WER_without_CE": 81.2,
+        "invalid_rate": 75.0,
+        "exact_match": 0.0,
+        "inference_seconds": 11.605919900001027
+    }
+]
