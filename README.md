@@ -163,6 +163,10 @@ Overview, text playground, dataset, training, model/tokenizer, official benchmar
 
 Improve copying through constrained decoding or alignment-aware supervision, explore larger training subsets, add partial-input augmentation and evaluate on a larger human-reviewed MSA dataset. Report any new post-processing results separately. Do not tune on the test set.
 
+## License
+
+The code in this repository is released under the [MIT License](LICENSE), copyright 2026 Ahmed Sameh. The Tashkeela benchmark (Fadel et al., 2019) and the Qwen2.5-0.5B-Instruct model are not part of this repository and keep their own licenses and attribution. See the references below.
+
 ## References
 
 1. Course brief, *NLP Project Ideas (Decoder-Only)*, Project 7.
