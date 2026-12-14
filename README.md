@@ -15,29 +15,25 @@ The system includes data preparation, decoder-only model adaptation, official ev
 
 ## Quick start (Windows PowerShell)
 
-This repository holds the code, reports and results. The datasets and the trained adapter are **not included** (see below), so the dashboard needs the adapter in place first.
+Install 64-bit Python 3.13 and use an NVIDIA GPU with a driver compatible with the CUDA 12.8 PyTorch build. Internet access is needed to install the dependencies and download the adapter and base model.
 
 ```powershell
 git clone https://github.com/ahmedrp-tech/Tashkeel-AI.git
 cd Tashkeel-AI
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
-python -m pip install -r requirements.txt
-python -m tashkeel_web.server
+powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 ```
 
-Open **http://127.0.0.1:8765**. The adapter loads lazily on the first inference request. Keep the terminal running; Ctrl+C stops the server. The app is local-only and does not call a remote AI API.
+The setup creates `.venv`, installs the CUDA build of PyTorch and the application dependencies, and downloads the trained adapter from the [GitHub release](https://github.com/ahmedrp-tech/Tashkeel-AI/releases/tag/v0.1.0). Running the application requires no training or dataset preparation.
 
-`requirements.txt` pins `torch==2.11.0+cu128`, a CUDA 12.8 build, so install PyTorch from the PyTorch CUDA index first (pip may need that version adjusted).
+Open [http://127.0.0.1:8765](http://127.0.0.1:8765) and try `ذهب الطالب إلى المدرسة` in the playground. The first request downloads the pinned Qwen2.5-0.5B-Instruct base model from Hugging Face if it is not cached. Inference runs locally. Stop the server with Ctrl+C.
 
-Requires a CUDA-enabled PyTorch build and GPU, access to the Qwen weights, and the adapter at `checkpoints/qwen-0.5b-main-5000/final_adapter/`.
+After setup, start the app with `.\.venv\Scripts\python.exe -m tashkeel_web.server`. Pass `-SkipLaunch` to set up the environment and adapter without starting the server.
 
-### Not included in this repository
+For manual adapter installation, extract `final_adapter.zip` into `checkpoints/qwen-0.5b-main-5000/final_adapter/`. That directory should contain `adapter_config.json` and `adapter_model.safetensors`.
 
-- `data/raw/` (the original Tashkeela benchmark repository) and `data/processed/` (train, validation and test JSONL). Get the benchmark from its original source and rebuild them with `src/preprocessing`.
-- `checkpoints/` (the LoRA checkpoints and the final adapter). Retrain with the commands below, or place a saved adapter at the path above.
-- `.venv/`.
+### Research files
+
+`requirements-runtime.txt` covers the web app and inference. `requirements.txt` records the original research environment. Raw and processed datasets and intermediate checkpoints are kept outside the repository. They are needed only for the relevant research workflows below.
 
 ## Repository layout
 
@@ -51,7 +47,7 @@ Tashkeel-AI/
   src/training/               # response-only SFT and QLoRA
   src/evaluation/             # baseline, official scoring, final and robustness
   src/error_analysis/         # diacritic breakdown
-  checkpoints/                # LoRA checkpoints and final adapter (not included)
+  checkpoints/                # final adapter installed by setup.ps1
   results/reports/            # data and training reports
   results/metrics/            # official predictions and metrics
   results/error_analysis/     # per-mark breakdown
