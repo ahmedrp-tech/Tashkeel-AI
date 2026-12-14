@@ -25,7 +25,7 @@ try {
             Invoke-Python -Executable python -Arguments @('-m', 'venv', '.venv')
         }
     }
-    Invoke-Python -Executable $venvPython -Arguments @('-c', 'import struct, sys; sys.exit(0 if sys.version_info[:2] == (3, 13) and struct.calcsize("P") == 8 else ''Use 64-bit Python 3.13 to create the .venv environment.'')')
+    Invoke-Python -Executable $venvPython -Arguments @('-c', 'import sys; sys.exit(0 if sys.version_info[:2] == (3, 13) and sys.maxsize > 2**32 else ''Use 64-bit Python 3.13 to create the .venv environment.'')')
 
     Write-Host 'Installing CUDA PyTorch and application dependencies...'
     Invoke-Python -Executable $venvPython -Arguments @('-m', 'pip', 'install', '--index-url', 'https://download.pytorch.org/whl/cu128', 'torch==2.11.0+cu128')
