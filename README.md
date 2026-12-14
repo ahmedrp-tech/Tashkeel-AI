@@ -13,6 +13,12 @@ Example (illustrative, not a measured prediction):
 
 The system includes data preparation, decoder-only model adaptation, official evaluation, two bonus experiments and a local FastAPI dashboard. The model is not guaranteed to preserve text or predict every mark correctly.
 
+## Try the model in Google Colab
+
+[Open the demo in Colab](https://colab.research.google.com/github/ahmedrp-tech/Tashkeel-AI/blob/main/notebooks/colab_demo.ipynb) and select a GPU runtime under **Runtime → Change runtime type**. Run the cells in order and edit the Arabic sentence in the last cell.
+
+The notebook downloads Qwen and the trained adapter into the Colab session. It runs inference on Colab's GPU and requires no local NVIDIA GPU, training, or dataset setup.
+
 ## Quick start (Windows PowerShell)
 
 Install 64-bit Python 3.13 and use an NVIDIA GPU with a driver compatible with the CUDA 12.8 PyTorch build. Internet access is needed to install the dependencies and download the adapter and base model.
